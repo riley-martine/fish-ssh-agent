@@ -9,5 +9,5 @@ function __ssh_agent_start -d "start a new ssh agent"
   end
   chmod 600 $SSH_ENV
   source $SSH_ENV > /dev/null
-  ssh-add --apple-load-keychain
+  /usr/bin/ssh-add --apple-load-keychain
 end
